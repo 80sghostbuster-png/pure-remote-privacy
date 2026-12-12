@@ -1,6 +1,6 @@
 # Pure Remote – Privacy Policy
 
-**App:** Pure Remote (Android package `com.spinremote.app`)
+**App:** Pure Remote (Android package `com.orionsoftwaresystems.pureremote`)
 **Last updated:** December 12, 2026
 **Contact:** [CONTACT EMAIL — ADD BEFORE PUBLISHING]
 

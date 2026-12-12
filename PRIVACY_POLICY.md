@@ -2,7 +2,7 @@
 
 **App:** Pure Remote (Android package `com.orionsoftwaresystems.pureremote`)
 **Last updated:** December 12, 2026
-**Contact:** [CONTACT EMAIL — ADD BEFORE PUBLISHING]
+**Contact:** orionsoftwaresystems@gmail.com
 
 Pure Remote turns your Android phone into a remote control for your TV or streaming device (Roku, Amazon Fire TV, Google TV / Android TV and VIZIO SmartCast). This policy explains what data the app uses, what stays on your phone, and what is collected by the Google services built into the app.
 
@@ -90,4 +90,4 @@ If this policy changes, we will update this page and the "Last updated" date abo
 
 ## 14. Contact
 
-Questions about this policy: [CONTACT EMAIL — ADD BEFORE PUBLISHING]
+Questions about this policy: orionsoftwaresystems@gmail.com
